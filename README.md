@@ -55,9 +55,9 @@ My learning journey: [My-Learnings](https://github.com/veerarajeswarik/My-Learni
 
 ### GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veerarajeswarik&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF334F&icon_color=D90429&text_color=A1A1AA)
-
 ![Contribution Animation](https://raw.githubusercontent.com/veerarajeswarik/veerarajeswarik/output/github-contribution-grid-snake.svg)
+
+[View my GitHub activity](https://github.com/veerarajeswarik?tab=overview)
 
 ---
 
