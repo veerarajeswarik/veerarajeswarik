@@ -3,6 +3,20 @@
 
 I'm a Computer Science and Engineering undergraduate at Sri Eshwar College of Engineering, currently strengthening my foundations in Java, Data Structures, Full-Stack Development and Backend Engineering.
 
+### Technical Toolkit
+
+**Currently focusing on:** Java, DSA and Backend Development
+
+**Languages:** Java, C, C++, Python, JavaScript, TypeScript
+
+**Frontend:** HTML5, CSS3, React, Tailwind CSS
+
+**Backend:** Spring Boot, Node.js, REST APIs
+
+**Databases:** MySQL, MongoDB
+
+**Tools:** Git, GitHub, VS Code, Postman, Maven
+
 ### Selected Projects
 
 - **VenoDec** — AI-powered voice scam detection system.
