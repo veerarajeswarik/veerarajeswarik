@@ -1,29 +1,40 @@
-![Veerarajeswari K](./assets/header.svg)
-[Portfolio](https://veerarajeswarik.netlify.app) · [GitHub](https://github.com/veerarajeswarik)
 
-I'm a Computer Science and Engineering undergraduate at Sri Eshwar College of Engineering, currently strengthening my foundations in Java, Data Structures, Full-Stack Development and Backend Engineering.
+![Veerarajeswari K](./assets/header.svg)
+
+[Portfolio](https://veerarajeswarik.netlify.app) · [LinkedIn](https://www.linkedin.com/in/kkveerarajeswari/)
+
+### About Me
+
+I'm a Computer Science and Engineering undergraduate at Sri Eshwar College of Engineering, graduating in 2029.
+
+I'm currently strengthening my foundations in Java, Data Structures, Backend Engineering and Full-Stack Development. I enjoy exploring technology through practical projects, hackathons and collaborative problem-solving.
+
+Open to remote software development internships.
 
 ### Technical Toolkit
 
-**Currently focusing on:** Java, DSA and Backend Development
+| Category | Technologies |
+|---|---|
+| Languages | Java, C, C++, Python, JavaScript, TypeScript |
+| Frontend | HTML5, CSS3, React, Tailwind CSS |
+| Backend | Spring Boot, Node.js, REST APIs |
+| Databases | MySQL, MongoDB |
+| Tools | Git, GitHub, VS Code, Postman, Maven |
 
-**Languages:** Java, C, C++, Python, JavaScript, TypeScript
-
-**Frontend:** HTML5, CSS3, React, Tailwind CSS
-
-**Backend:** Spring Boot, Node.js, REST APIs
-
-**Databases:** MySQL, MongoDB
-
-**Tools:** Git, GitHub, VS Code, Postman, Maven
+These are technologies I have explored through coursework, projects and ongoing learning.
 
 ### Selected Projects
 
-- **VenoDec** — AI-powered voice scam detection system.
-- **Uzhiro** — Smart agricultural connectivity platform.
-- **Accentra** — Smart accounting management platform.
-- **SentinelAI** — AI-powered accident detection system.
-- **BROLY** — Personal AI voice assistant.
+| Project | Description |
+|---|---|
+| [VenoDec](https://github.com/veerarajeswarik/VenoDec-TheAIVoiceCloningDetector) | AI-powered voice clone detection |
+| [Accentra](https://github.com/veerarajeswarik/Accentra) | Smart accounting and financial collaboration |
+| [Uzhiro](https://github.com/veerarajeswarik/UZHIRO-The-farmer-and-labour-collaborator) | Farmer and agricultural labour collaboration |
+| [SentinelAI](https://github.com/veerarajeswarik/sentinelAI) | AI-powered accident detection prototype |
+| [Smart Disaster Relief](https://github.com/veerarajeswarik/SmartDisasterRelief) | Disaster relief and logistics management |
+| [SkillSwap](https://github.com/veerarajeswarik/SkillSwap) | Skill exchange platform |
+
+I'm also developing BROLY, a personal Android voice assistant.
 
 ### Achievements
 
@@ -36,17 +47,18 @@ I'm a Computer Science and Engineering undergraduate at Sri Eshwar College of En
 ### Currently Learning
 
 - Java and Data Structures & Algorithms
-- Full-Stack Development
-- Backend Engineering
-- Independent Problem Solving
-- Git and Open-Source Collaboration
+- Backend architecture and API development
+- Independent problem-solving
+- Git and open-source collaboration
 
-### Career Interests
+My learning journey: [My-Learnings](https://github.com/veerarajeswarik/My-Learnings)
 
-Software Engineering · Backend Systems · Full-Stack Development
+### GitHub Activity
 
-Open to remote software development internships.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veerarajeswarik&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF334F&icon_color=D90429&text_color=A1A1AA)
+
+![Contribution Animation](https://raw.githubusercontent.com/veerarajeswarik/veerarajeswarik/output/github-contribution-grid-snake.svg)
 
 ---
 
-**Think Big. Build Bold. Create Impact.**
+*Think Big. Build Bold. Create Impact.*
