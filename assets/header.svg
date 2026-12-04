@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="250" viewBox="0 0 830 250" role="img" aria-labelledby="title desc">
+  <title id="title">Veerarajeswari K</title>
+  <desc id="desc">Computer Science &amp; Engineering Undergraduate. Java, Backend Engineering, Full-Stack Development. SECE '29, Tamil Nadu, India.</desc>
+  <!-- Colours and system fonts -->
+  <style>
+    .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .primary { fill: #F5F5F5; }
+    .secondary { fill: #A1A1AA; }
+    .accent { fill: #D90429; }
+    /* Terminal cursor animation */
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; }
+    }
+  </style>
+  <!-- Background and crimson accent line -->
+  <rect width="830" height="250" fill="#0d1117"/>
+  <rect x="48" y="44" width="2" height="162" fill="#D90429"/>
+  <!-- Developer symbol and blinking cursor -->
+  <text x="76" y="68" class="mono accent" font-size="16" font-weight="600">&lt;/&gt;</text>
+  <rect class="cursor accent" x="111" y="55" width="8" height="16"/>
+  <!-- Name and academic role -->
+  <text x="76" y="118" class="sans primary" font-size="36" font-weight="600">Veerarajeswari K</text>
+  <text x="76" y="148" class="sans secondary" font-size="17">Computer Science &amp; Engineering Undergraduate</text>
+  <!-- Focus areas -->
+  <text x="76" y="178" class="mono secondary" font-size="14">Java<tspan class="accent" dx="8" dy="0">·</tspan><tspan dx="8">Backend Engineering</tspan><tspan class="accent" dx="8">·</tspan><tspan dx="8">Full-Stack Development</tspan></text>
+  <!-- College and location -->
+  <text x="76" y="204" class="mono secondary" font-size="13">SECE '29 — Tamil Nadu, India</text>
+</svg>
