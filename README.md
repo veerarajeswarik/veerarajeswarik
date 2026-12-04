@@ -1,7 +1,4 @@
-# Veerarajeswari K
-
-**Aspiring Software Engineer | CSE Undergraduate '29**
-
+![Veerarajeswari K](./assets/header.svg)
 [Portfolio](https://veerarajeswarik.netlify.app) · [GitHub](https://github.com/veerarajeswarik)
 
 I'm a Computer Science and Engineering undergraduate at Sri Eshwar College of Engineering, currently strengthening my foundations in Java, Data Structures, Full-Stack Development and Backend Engineering.
