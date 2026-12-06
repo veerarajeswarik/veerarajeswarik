@@ -53,12 +53,18 @@ I'm also developing BROLY, a personal Android voice assistant.
 
 My learning journey: [My-Learnings](https://github.com/veerarajeswarik/My-Learnings)
 
-### GitHub Activity
+
+### Engineering Activity
+
+![Engineering Activity Dashboard](./assets/activity.svg)
+
+[GitHub Activity](https://github.com/veerarajeswarik?tab=overview) · [LeetCode Profile](https://leetcode.com/u/VEERARAJESWARI/)
+
+### Contribution Animation
 
 ![Contribution Animation](https://raw.githubusercontent.com/veerarajeswarik/veerarajeswarik/output/github-contribution-grid-snake.svg)
-
-[View my GitHub activity](https://github.com/veerarajeswarik?tab=overview)
 
 ---
 
 *Think Big. Build Bold. Create Impact.*
+
