@@ -1,59 +1,44 @@
-![Veerarajeswari K — Aspiring Software Engineer](./assets/portfolio-hero.svg)
+![Veerarajeswari K — Aspiring Software Engineer](assets/vk/hero.svg)
 
-[**PORTFOLIO ↗**](https://veerarajeswarik.netlify.app/) · [LINKEDIN ↗](https://www.linkedin.com/in/kkveerarajeswari/) · [LEETCODE ↗](https://leetcode.com/u/VEERARAJESWARI/)
+[Portfolio](https://veerarajeswarik.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kkveerarajeswari/) · [LeetCode](https://leetcode.com/u/VEERARAJESWARI/)
 
-### 01 / ENGINEERING ACTIVITY
-## Every day. Every line.
+## 01 / Every day. Every line.
 
-![Combined GitHub and LeetCode activity](./assets/activity.svg)
+![GitHub and LeetCode activity](assets/activity.svg)
 
-### 02 / ABOUT ME
-## Curiosity meets ambition.
+## 02 / Curiosity meets ambition.
 
-![Developer terminal](./assets/portfolio-terminal.svg)
+I'm a Computer Science and Engineering undergraduate at Sri Eshwar College of Engineering, graduating in 2029. I'm strengthening my foundations in Java, DSA, backend engineering and full-stack development through projects and independent practice. Open to remote software development internships.
 
-I'm a Computer Science and Engineering undergraduate exploring software engineering through practical projects, hackathons and independent problem-solving. Open to remote software development internships.
+```text
+veera@dev:~$ whoami
+focus    : Java · DSA · Backend Engineering
+status   : Learning & Building
+```
 
-### 03 / TECHNICAL TOOLKIT
-## Tools of the craft.
+## 03 / Tools of the craft.
 
-![Technologies](https://skillicons.dev/icons?i=java,spring,python,c,cpp,react,ts,js,mysql,mongodb,git,nodejs&theme=dark&perline=6)
+![Technology toolkit](https://skillicons.dev/icons?i=java,spring,python,c,cpp,js,ts,react,mysql,mongodb,git,nodejs&theme=dark&perline=12)
 
 Technologies explored through coursework, projects and ongoing learning.
 
-### 04 / SELECTED WORK
-## Ideas into reality.
+## 04 / Ideas into reality.
 
-[<img src="./assets/portfolio-project-0.svg" width="48%" alt="VenoDec">](https://github.com/veerarajeswarik/VenoDec-TheAIVoiceCloningDetector)
-[<img src="./assets/portfolio-project-1.svg" width="48%" alt="Accentra">](https://github.com/veerarajeswarik/Accentra)
+<table><tr><td width="50%" valign="top"><a href="https://github.com/veerarajeswarik/VenoDec-TheAIVoiceCloningDetector"><img src="assets/vk/venodec.jpg" alt="VenoDec project screenshot" width="100%" /></a><br/><b>VenoDec</b><br/>AI / Cybersecurity<br/><sub>Basic model completed</sub><br/><a href="https://github.com/veerarajeswarik/VenoDec-TheAIVoiceCloningDetector">View project →</a></td><td width="50%" valign="top"><a href="https://github.com/veerarajeswarik/UZHIRO-The-farmer-and-labour-collaborator"><img src="assets/vk/uzhiro.jpg" alt="Uzhiro project screenshot" width="100%" /></a><br/><b>Uzhiro</b><br/>AgriTech / Full-Stack<br/><sub>Basic model completed</sub><br/><a href="https://github.com/veerarajeswarik/UZHIRO-The-farmer-and-labour-collaborator">View project →</a></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/veerarajeswarik/Accentra"><img src="assets/vk/accentra.jpg" alt="Accentra project screenshot" width="100%" /></a><br/><b>Accentra</b><br/>FinTech / Full-Stack<br/><sub>In progress</sub><br/><a href="https://github.com/veerarajeswarik/Accentra">View project →</a></td><td width="50%" valign="top"><a href="https://github.com/veerarajeswarik/sentinelAI"><img src="assets/vk/sentinelai.jpg" alt="SentinelAI concept illustration" width="100%" /></a><br/><b>SentinelAI</b><br/>Computer Vision / Public Safety<br/><sub>Design and modeling phase · Concept illustration</sub><br/><a href="https://github.com/veerarajeswarik/sentinelAI">View project →</a></td></tr></table>
 
-[<img src="./assets/portfolio-project-2.svg" width="48%" alt="Uzhiro">](https://github.com/veerarajeswarik/UZHIRO-The-farmer-and-labour-collaborator)
-[<img src="./assets/portfolio-project-3.svg" width="48%" alt="SentinelAI">](https://github.com/veerarajeswarik/sentinelAI)
+More work: [SkillSwap](https://github.com/veerarajeswarik/SkillSwap) · [Smart Disaster Relief](https://github.com/veerarajeswarik/SmartDisasterRelief)
 
-[<img src="./assets/portfolio-project-4.svg" width="48%" alt="SkillSwap">](https://github.com/veerarajeswarik/SkillSwap)
-[<img src="./assets/portfolio-project-5.svg" width="48%" alt="Smart Disaster Relief">](https://github.com/veerarajeswarik/SmartDisasterRelief)
+## 05 / Beyond the classroom.
 
-Also developing [BROLY](https://github.com/veerarajeswarik/BROLY), a personal Android voice assistant.
+- **₹10,000 team cash prize** — D-Techminds 2026, VenoDec
+- **9th / 200+ teams** — Code Insomnia
+- **Top 30 / 400+ teams** — SelfE Hackathon
+- **4th place** — KIT Udhayam Project Expo
 
-### 05 / MILESTONES
-## Beyond the classroom.
-
-| Milestone | Achievement |
-|---|---|
-| D-Techminds2k26 | ₹10,000 cash prize |
-| Code Insomnia | 9th among 200+ teams |
-| SelfE Hackathon | Top 30 among 400+ teams |
-| KIT Udhayam Project Expo | 4th place |
-
-### 06 / CURRENT MISSION
-## Always evolving.
+## 06 / Always evolving.
 
 Java & DSA · Backend architecture · Independent problem-solving · Open-source collaboration
 
-[My learning journey ↗](https://github.com/veerarajeswarik/My-Learnings)
+[My learning journey](https://github.com/veerarajeswarik/My-Learnings)
 
-### 07 / CONTRIBUTION ANIMATION
-
-![Contribution snake](https://raw.githubusercontent.com/veerarajeswarik/veerarajeswarik/output/github-contribution-grid-snake.svg)
-
-![Think Big. Build Bold. Create Impact.](./assets/portfolio-footer.svg)
+![Think Big. Build Bold. Create Impact.](assets/vk/footer.svg)
