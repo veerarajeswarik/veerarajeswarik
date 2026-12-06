@@ -1,74 +1,59 @@
-<table><tr><td width="24%"><img src="./assets/portrait.jpg" alt="Veerarajeswari K" width="180"></td><td><img src="./assets/identity.svg" alt="Veerarajeswari K — CSE undergraduate"></td></tr></table>
+![Veerarajeswari K — Aspiring Software Engineer](./assets/portfolio-hero.svg)
 
-[Portfolio](https://veerarajeswarik.netlify.app) · [LinkedIn](https://www.linkedin.com/in/kkveerarajeswari/) · [LeetCode](https://leetcode.com/u/VEERARAJESWARI/)
+[**PORTFOLIO ↗**](https://veerarajeswarik.netlify.app/) · [LINKEDIN ↗](https://www.linkedin.com/in/kkveerarajeswari/) · [LEETCODE ↗](https://leetcode.com/u/VEERARAJESWARI/)
 
-### 01 / About me
+### 01 / ENGINEERING ACTIVITY
+## Every day. Every line.
 
-```text
-veera@github:~$ whoami
-Name       : Veerarajeswari K
-Education  : B.E. CSE | SECE '29
-Focus      : Java, DSA, backend and full-stack development
-Status     : Learning, building and open to remote internships
-```
+![Combined GitHub and LeetCode activity](./assets/activity.svg)
 
-I enjoy exploring practical software projects, hackathons and collaborative problem-solving. I'm working on becoming a more independent developer.
+### 02 / ABOUT ME
+## Curiosity meets ambition.
 
-### 02 / Technical toolkit
+![Developer terminal](./assets/portfolio-terminal.svg)
 
-**Languages**
+I'm a Computer Science and Engineering undergraduate exploring software engineering through practical projects, hackathons and independent problem-solving. Open to remote software development internships.
 
-![Languages](https://skillicons.dev/icons?i=java,c,cpp,python,js,ts&theme=dark)
+### 03 / TECHNICAL TOOLKIT
+## Tools of the craft.
 
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark)
-
-**Backend & databases**
-
-![Backend & databases](https://skillicons.dev/icons?i=spring,nodejs,mysql,mongodb&theme=dark)
-
-**Tools**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,maven&theme=dark)
+![Technologies](https://skillicons.dev/icons?i=java,spring,python,c,cpp,react,ts,js,mysql,mongodb,git,nodejs&theme=dark&perline=6)
 
 Technologies explored through coursework, projects and ongoing learning.
 
-### 03 / Engineering activity
+### 04 / SELECTED WORK
+## Ideas into reality.
 
-![Combined activity calendar](./assets/activity.svg)
+[<img src="./assets/portfolio-project-0.svg" width="48%" alt="VenoDec">](https://github.com/veerarajeswarik/VenoDec-TheAIVoiceCloningDetector)
+[<img src="./assets/portfolio-project-1.svg" width="48%" alt="Accentra">](https://github.com/veerarajeswarik/Accentra)
 
-![Coding statistics](./assets/stats.svg)
+[<img src="./assets/portfolio-project-2.svg" width="48%" alt="Uzhiro">](https://github.com/veerarajeswarik/UZHIRO-The-farmer-and-labour-collaborator)
+[<img src="./assets/portfolio-project-3.svg" width="48%" alt="SentinelAI">](https://github.com/veerarajeswarik/sentinelAI)
 
-![Repository language breakdown](./assets/languages.svg)
-
-### 04 / Selected projects
-
-[![VenoDec](./assets/project-0.svg)](https://github.com/veerarajeswarik/VenoDec-TheAIVoiceCloningDetector) [![Accentra](./assets/project-1.svg)](https://github.com/veerarajeswarik/Accentra)
-
-[![Uzhiro](./assets/project-2.svg)](https://github.com/veerarajeswarik/UZHIRO-The-farmer-and-labour-collaborator) [![SentinelAI](./assets/project-3.svg)](https://github.com/veerarajeswarik/sentinelAI)
-
-[![Smart Disaster Relief](./assets/project-4.svg)](https://github.com/veerarajeswarik/SmartDisasterRelief) [![SkillSwap](./assets/project-5.svg)](https://github.com/veerarajeswarik/SkillSwap)
+[<img src="./assets/portfolio-project-4.svg" width="48%" alt="SkillSwap">](https://github.com/veerarajeswarik/SkillSwap)
+[<img src="./assets/portfolio-project-5.svg" width="48%" alt="Smart Disaster Relief">](https://github.com/veerarajeswarik/SmartDisasterRelief)
 
 Also developing [BROLY](https://github.com/veerarajeswarik/BROLY), a personal Android voice assistant.
 
-### 05 / Milestones
+### 05 / MILESTONES
+## Beyond the classroom.
 
-- ₹10,000 cash prize at D-Techminds2k26.
-- 9th place among 200+ teams at Code Insomnia.
-- Top 30 among 400+ teams at SelfE Hackathon.
-- 4th place at KIT Udhayam Project Expo.
+| Milestone | Achievement |
+|---|---|
+| D-Techminds2k26 | ₹10,000 cash prize |
+| Code Insomnia | 9th among 200+ teams |
+| SelfE Hackathon | Top 30 among 400+ teams |
+| KIT Udhayam Project Expo | 4th place |
 
-### 06 / Currently learning
+### 06 / CURRENT MISSION
+## Always evolving.
 
-Java and DSA · Backend architecture · Independent problem-solving · Git and open-source collaboration
+Java & DSA · Backend architecture · Independent problem-solving · Open-source collaboration
 
-[My-Learnings](https://github.com/veerarajeswarik/My-Learnings)
+[My learning journey ↗](https://github.com/veerarajeswarik/My-Learnings)
 
-### 07 / Contribution animation
+### 07 / CONTRIBUTION ANIMATION
 
 ![Contribution snake](https://raw.githubusercontent.com/veerarajeswarik/veerarajeswarik/output/github-contribution-grid-snake.svg)
 
-> Build things that matter. Keep learning along the way.
-
-![Think Big. Build Bold. Create Impact.](./assets/footer.svg)
+![Think Big. Build Bold. Create Impact.](./assets/portfolio-footer.svg)
