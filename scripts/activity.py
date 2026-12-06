@@ -23,33 +23,64 @@ def leetcode():
     q='''query($u:String!){matchedUser(username:$u){submitStatsGlobal{acSubmissionNum{difficulty count}}}}'''
     stats=request(url,q,{'u':u},headers)['matchedUser']['submitStatsGlobal']['acSubmissionNum']
     return counts,next(x['count'] for x in stats if x['difficulty']=='All')
+def svg(w,h,body):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><rect width="{w}" height="{h}" rx="8" fill="#0d1117"/>{body}</svg>'
+def text(x,y,s,size=14,color='#a1a1aa'):
+    return f'<text x="{x}" y="{y}" font-family="Arial,sans-serif" font-size="{size}" fill="{color}">{html.escape(str(s))}</text>'
 def render(gh,lc,stats,solved):
-    a=['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="365" viewBox="0 0 830 365" role="img" aria-label="Engineering activity dashboard">','<rect width="830" height="365" rx="12" fill="#0d1117" stroke="#30363d"/>']
-    def text(x,y,s,size=12,color='#a1a1aa',weight=400): a.append(f'<text x="{x}" y="{y}" font-family="Arial,sans-serif" font-size="{size}" fill="{color}" font-weight="{weight}">{html.escape(str(s))}</text>')
-    text(24,32,'ENGINEERING ACTIVITY',19,'#f5f5f5',700); text(24,53,'GitHub + LeetCode | rolling 365 days | UTC')
-    offset=(start.weekday()+1)%7; palette=['#21262d','#450d1b','#80132a','#ba1536','#ff334f']; total=[]; lastmonth=None
+    a=[text(20,24,'Learning, building and solving problems — one day at a time.',15,'#f5f5f5')]; total=[]; last=None
+    palette=['#21262d','#6e1027','#a70e30','#d90429','#ff526c']
+    offset=(start.weekday()+1)%7
     for i,d in enumerate(days):
-        g=gh.get(d,0); l=lc.get(d,0) if lc is not None else 0; n=g+l; total.append(n); col,row=divmod(i+offset,7); x=25+col*14.7; y=86+row*14.7
-        if d.month!=lastmonth:
-            text(x,77,d.strftime('%b'),9); lastmonth=d.month
-        level=0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=10 else 4
-        a.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="12" height="12" rx="2" fill="{palette[level]}"><title>{d}: GitHub {g}; LeetCode {l if lc is not None else "unavailable"}</title></rect>')
-    text(25,205,f'GitHub: {sum(gh.get(d,0) for d in days):,} contributions'); text(300,205,'LeetCode: '+(f'{sum(lc.get(d,0) for d in days):,} submissions' if lc is not None else 'unavailable'))
-    for i,c in enumerate(palette): a.append(f'<rect x="{700+i*15}" y="194" width="12" height="12" rx="2" fill="{c}"/>')
+        g=gh.get(d,0); l=lc.get(d,0) if lc is not None else 0; n=g+l; total.append(n); col,row=divmod(i+offset,7); x=20+col*15; y=58+row*16
+        if d.month!=last: a.append(text(x,49,d.strftime('%b'),10)); last=d.month
+        level=0 if not g else 1 if g==1 else 2 if g<=3 else 3 if g<=6 else 4
+        fill=palette[level] if g else '#4b351a' if l else palette[0]
+        stroke='#f2b84b' if l else '#30363d'
+        a.append(f'<rect x="{x}" y="{y}" width="12.5" height="13" rx="2" fill="{fill}" stroke="{stroke}" stroke-width="{1.3 if l else .5}"><title>{d}: GitHub {g}; LeetCode {l if lc is not None else "unavailable"}</title></rect>')
+    a.append(text(20,191,f'{sum(total):,} recorded activities in the last 365 days'+(' (GitHub only)' if lc is None else ''),16,'#f5f5f5'))
+    a.append(text(20,214,f'GitHub {sum(gh.get(d,0) for d in days):,} contributions',12,'#ff526c'))
+    a.append(text(280,214,'LeetCode '+(f'{sum(lc.get(d,0) for d in days):,} submissions' if lc is not None else 'unavailable'),12,'#f2b84b'))
+    a.append(text(20,235,'UTC · Gold outline = LeetCode activity · Submissions are not unique solves',10))
     streak=best=0
     for n in total: streak=streak+1 if n else 0; best=max(best,streak)
     current=0
     for n in reversed(total if total[-1] else total[:-1]):
         if not n: break
         current+=1
-    cards=[('GitHub commits',stats['totalCommitContributions']),('PRs opened',stats['totalPullRequestContributions']),('Issues opened',stats['totalIssueContributions']),('PR reviews',stats['totalPullRequestReviewContributions']),('LeetCode solved (all time)',solved if solved is not None else 'N/A'),('Active streak / best',f'{current} / {best} days' if lc is not None else 'N/A')]
+    b=[text(20,25,'Coding statistics',17,'#f5f5f5')]
+    cards=[('Commits',stats['totalCommitContributions']),('Pull requests',stats['totalPullRequestContributions']),('Issues',stats['totalIssueContributions']),('PR reviews',stats['totalPullRequestReviewContributions']),('LeetCode solved (all time)',solved if solved is not None else 'Unavailable'),('Streak / best (days)',f'{current} / {best}' if lc is not None else 'Unavailable')]
     for i,(label,val) in enumerate(cards):
-        x=25+(i%3)*263; y=221+(i//3)*55
-        a.append(f'<rect x="{x}" y="{y}" width="253" height="48" rx="5" fill="#161b22" stroke="#30363d"/>'); text(x+10,y+15,label,10); text(x+10,y+36,val,18,'#ff526c',700)
-    text(25,350,'Updated '+now.strftime('%Y-%m-%d %H:%M UTC')+' | Submissions are not unique solves.'+(' | Heatmap: GitHub only.' if lc is None else ''),10)
-    return '\n'.join(a+['</svg>'])
+        x=20+i%3*270; y=42+i//3*62
+        b.append(f'<rect x="{x}" y="{y}" width="250" height="54" rx="5" fill="#161b22" stroke="#30363d"/>'); b.extend([text(x+10,y+18,label,12),text(x+10,y+40,val,18,'#ff526c')])
+    b.append(text(20,180,'GitHub and streak: rolling 365 days · Updated '+now.strftime('%Y-%m-%d %H:%M UTC'),10))
+    return svg(830,250,''.join(a)),svg(830,195,''.join(b))
+def languages():
+    totals={}; cursor=None
+    q="""query($u:String!,$c:String){user(login:$u){repositories(first:50,after:$c,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){pageInfo{hasNextPage endCursor}nodes{languages(first:100){edges{size node{name}}}}}}}"""
+    while True:
+        r=request('https://api.github.com/graphql',q,{'u':'veerarajeswarik','c':cursor},{'Authorization':'Bearer '+os.environ['GH_TOKEN']})['user']['repositories']
+        for repo in r['nodes']:
+            for e in repo['languages']['edges']:
+                n=e['node']['name']; totals[n]=totals.get(n,0)+e['size']
+        if not r['pageInfo']['hasNextPage']: break
+        cursor=r['pageInfo']['endCursor']
+    return totals
+def render_languages(totals):
+    a=[text(20,26,'Repository languages',17,'#f5f5f5'),text(20,46,'Public owned non-fork repositories · code bytes, not proficiency',11)]
+    if not totals: return svg(830,85,''.join(a)+text(20,70,'No language data available'))
+    pairs=sorted(totals.items(),key=lambda x:-x[1]); total=sum(totals.values()); top=pairs[:6]; rest=sum(v for _,v in pairs[6:]); top+= [('Other',rest)] if rest else []
+    colors=['#ff334f','#b51638','#f2b84b','#4493f8','#a78bfa','#2ea043','#71717a']; x=20
+    for i,(n,v) in enumerate(top):
+        w=790*v/total; a.append(f'<rect x="{x}" y="60" width="{w}" height="12" fill="{colors[i]}"/>'); x+=w
+        xx=20+i%3*270; yy=95+i//3*22; a.append(f'<circle cx="{xx+5}" cy="{yy-4}" r="4" fill="{colors[i]}"/>'); a.append(text(xx+15,yy,f'{n} {100*v/total:.1f}%',12))
+    return svg(830,155,''.join(a))
 if __name__=='__main__':
     gh,stats=github()
     try: lc,solved=leetcode()
-    except Exception: print('LeetCode unavailable; rendering GitHub-only data'); lc=solved=None
-    path=pathlib.Path('assets/activity.svg'); path.parent.mkdir(exist_ok=True); path.write_text(render(gh,lc,stats,solved),encoding='utf-8')
+    except Exception: print('LeetCode unavailable'); lc=solved=None
+    try: lang=languages()
+    except Exception: print('Language data unavailable'); lang={}
+    path=pathlib.Path('assets'); path.mkdir(exist_ok=True)
+    activity,statistics=render(gh,lc,stats,solved)
+    for name,content in [('activity.svg',activity),('stats.svg',statistics),('languages.svg',render_languages(lang))]: (path/name).write_text(content,encoding='utf-8')
